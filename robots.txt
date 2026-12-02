@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://idmekpm.github.io/sitemap.xml
